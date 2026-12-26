@@ -5,7 +5,7 @@ I build small tools, use them myself, and fix what breaks.
 
 ### Building
 
-- **[youtube-super-mcp](https://github.com/yasinkocakdev/youtube-super-mcp)** [![PyPI](https://img.shields.io/pypi/v/youtube-super-mcp?style=flat-square&label=&color=c8ff00)](https://pypi.org/project/youtube-super-mcp/)<br>
+- **[youtube-super-mcp](https://github.com/yasinkocakdev/youtube-super-mcp)** [![PyPI](https://img.shields.io/pypi/v/youtube-super-mcp?style=flat-square&label=&color=b5140f)](https://pypi.org/project/youtube-super-mcp/)<br>
   Paste a YouTube link into Claude Code, ask a question, click the second it was said. Python, open source.
 - **[TechDigest](https://github.com/yasinkocakdev/TechDigest)** · [live archive](https://yasinkocakdev.github.io/TechDigest/)<br>
   Collects tech news from 14 feeds every morning and ranks each story by how many outlets covered it. C#, .NET 10.
