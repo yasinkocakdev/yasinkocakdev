@@ -1,4 +1,4 @@
-<img src="banner.webp" alt="A short film. A rainy night, one lit window, someone still coding. A black cat asks: It's 3 a.m. Why are you still up? The answer: No pain, no Main(). Title card: KOÇAK. Written, directed and debugged by Yasin Koçak." width="100%">
+<img src="banner.webp" alt="A short film. A rainy night, one lit window, someone still coding. A black cat asks: It's 3 a.m. Why are you still up? The answer: No pain, no Main(). On the screen: while (!different) Build(); Ship(); The whole city lights up, and that one window goes dark. Title card: KOÇAK. Written, directed and debugged by Yasin Koçak." width="100%">
 
 Hey, I'm Yasin, an IT student from Türkiye on my way to backend development with C# and .NET.
 I build small tools, use them myself, and fix what breaks.
