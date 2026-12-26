@@ -17,8 +17,8 @@ I build small tools, use them myself, and fix what breaks.
 ### Learning
 
 - **[csharp-journey](https://github.com/yasinkocakdev/csharp-journey)**: five console apps, from `if`/`else` to classes and inheritance.
-- **[konaklio](https://github.com/yasinkocakdev/konaklio)**: a hotel booking front end for a school project. HTML, CSS and Bootstrap.
-- **[shelfwise](https://github.com/yasinkocakdev/shelfwise)**: a small library website. Static for now; next I rewrite it myself in ASP.NET Core MVC.
+- **[konaklio](https://github.com/yasinkocakdev/konaklio)** · [live site](https://konaklio.yasinkocakdev.workers.dev): a hotel booking front end for a school project. HTML, CSS and Bootstrap.
+- **[shelfwise](https://github.com/yasinkocakdev/shelfwise)** · [live site](https://shelfwise.yasinkocakdev.workers.dev): a small library website. Static for now; next I rewrite it myself in ASP.NET Core MVC.
 
 ### How I work
 
